@@ -1,0 +1,7 @@
+"Hello! My name is Ahmad, and I love programming.
+ Python is amazing, isn't it? 
+ I've been learning dictionaries, lists, and strings. 
+ Sometimes, I wonder: how did programmers work before Python?
+ Well, they used C, C++, and Java. 
+ Today's weather is nice; let's code outside! 
+ Don't you think that's a great idea?"

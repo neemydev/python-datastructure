@@ -1,0 +1,6 @@
+
+--- Content from file1.txt ---
+Content of file 1
+
+--- Content from file2.txt ---
+Content of file 2
